@@ -1,0 +1,14 @@
+{
+  "name": "gemboss",
+  "owner": { "name": "GemBoss", "url": "https://gemboss.ai" },
+  "metadata": { "description": "GemBoss for Claude Code: build, test and measure ecommerce pages from your terminal." },
+  "plugins": [
+    {
+      "name": "gemboss",
+      "source": "./",
+      "description": "Build, test and measure ecommerce pages and stores. Every change waits as a draft for your approval.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

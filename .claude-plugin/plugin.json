@@ -1,0 +1,20 @@
+{
+  "name": "gemboss",
+  "displayName": "GemBoss",
+  "version": "1.0.0",
+  "description": "Build, test and measure ecommerce pages and stores. Every change waits as a draft for your approval.",
+  "author": {
+    "name": "GemBoss",
+    "url": "https://gemboss.ai"
+  },
+  "homepage": "https://gemboss.ai/product/mcp",
+  "repository": "https://github.com/gemboss-ai/gemboss-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "shopify",
+    "landing-pages",
+    "analytics",
+    "mcp"
+  ]
+}
