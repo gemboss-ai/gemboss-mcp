@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gemboss": {
+      "type": "http",
+      "url": "https://mcp.gemboss.ai/directory/mcp"
+    }
+  }
+}

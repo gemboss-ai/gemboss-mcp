@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gemboss",
+  "version": "1.0.0",
+  "description": "Build, test and measure ecommerce pages and stores. Every change waits as a draft for your approval.",
+  "author": {
+    "name": "GemBoss",
+    "url": "https://gemboss.ai"
+  },
+  "homepage": "https://gemboss.ai/product/mcp",
+  "repository": "https://github.com/gemboss-ai/gemboss-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "shopify",
+    "landing-pages",
+    "analytics",
+    "conversion"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "GemBoss",
+        "shortDescription": "Build and test store pages",
+        "longDescription": "GemBoss builds and hosts storefronts and landing pages for Shopify merchants. This plugin lets the agent work on the GemBoss stores you choose.\n\nBuild: start a landing page from a brief or from a page in GemBoss's library, render it on desktop and mobile, measure layout problems, and revise sections or copy until it passes. The agent writes the words; GemBoss saves the page as a draft and keeps every change in an undo history.\n\nMeasure: read the store's funnel, conversion by device, traffic channel, new or returning visitor, day and hour, revenue per campaign and per creator, page performance, heatmaps and session recordings as text. Google Analytics 4 and Search Console numbers appear once they are connected in GemBoss.\n\nDecide: rank the pages worth fixing first by measured opportunity, read GemBoss's ranked conversion ideas, and compare against what pages in your niche commonly run.\n\nNothing goes live from a chat. Publishing is a request that a person approves in GemBoss, and pages are archived rather than deleted. What the agent may change in each store follows your role there.",
+        "developerName": "GemBoss",
+        "category": "Productivity",
+        "capabilities": [
+          "Build a landing page from a brief and check it on desktop and mobile",
+          "Revise a page's sections and copy as a draft, with undo",
+          "Send a finished page for a person to approve and publish in GemBoss",
+          "Read a store's funnel, conversion by device, channel and visitor type",
+          "Rank the pages worth fixing first by measured opportunity",
+          "Read heatmaps and session recordings as text"
+        ],
+        "websiteURL": "https://gemboss.ai/product/mcp",
+        "supportURL": "https://gemboss.ai/contact",
+        "privacyPolicyURL": "https://gemboss.ai/privacy",
+        "termsOfServiceURL": "https://gemboss.ai/terms",
+        "defaultPrompt": [
+          "List my GemBoss pages and tell me which one to fix first, and why.",
+          "Build a landing page for my best seller for cold traffic from Meta ads. Show me the preview; do not publish.",
+          "Compare mobile and desktop conversion on my store over the last 30 days and suggest one change."
+        ],
+        "brandColor": "#5661F5",
+        "composerIcon": "./assets/gemboss.svg",
+        "logo": "./assets/gemboss-512.png"
+      }
+    }
+  }
+}
